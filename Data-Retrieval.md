@@ -6,11 +6,11 @@ Download and unzip the sra toolkit.
 Add the the filepath for the bin directory in the sla toolkit to your bash path.    
     `PATH=$PATH:/path/to/toolkit/sratoolkit/bin`
 
-Convert the .sra file into a .fasta file using fastaq-dump.   
-    `fastaq-dump --fasta <filename>`
+Convert the .sra file into a .fastq file using fastaq-dump.   
+    `fastaq-dump <filename>`
 
-In python, fasta files can be read in using the Bio.SeqIO module. The following code prints out every nucleotide sequence from the .fasta file.
+In python, .fastq files can be read in using the Bio.SeqIO module. The following code displays the sequences from the .fastq file.
 
     from Bio import SeqIO  
-    for seq_record in SeqIO.parse("examplename.fasta", "fasta"):    
+    for seq_record in SeqIO.parse("examplename.fastq", "fastq"):    
             print(repr(seq_record.seq))
