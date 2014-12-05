@@ -6,8 +6,8 @@ Download and unzip the sra toolkit.
 Add the the filepath for the bin directory in the sla toolkit to your bash path.    
     `PATH=$PATH:/path/to/toolkit/sratoolkit/bin`
 
-Convert the .sra file into a .fastq file using fastaq-dump.   
-    `fastaq-dump <filename>`
+Convert the .sra file into a .fastq file using fastq-dump.   
+    `fastq-dump <filename>`
 
 In python, .fastq files can be read in using the Bio.SeqIO module. The following code displays the sequences from the .fastq file.
 
