@@ -1,13 +1,11 @@
-Download data files in .sra format.
-
 Download and unzip the sra toolkit.    
     http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?cmd=show&f=software&m=software&s=software
 
 Add the the filepath for the bin directory in the sla toolkit to your bash path.    
-    `PATH=$PATH:/path/to/toolkit/sratoolkit/bin`
+    `export PATH=$PATH:/path/to/toolkit/sratoolkit/bin`
 
-Convert the .sra file into a .fastq file using fastq-dump.   
-    `fastq-dump <filename>`
+Download .sra files and convert them to .fastq format. This has been automated in `getdata.py`.  
+    `python getdata.py path/to/data/directory/`
 
 In python, .fastq files can be read in using the Bio.SeqIO module. The following code displays the sequences from the .fastq file.
 
