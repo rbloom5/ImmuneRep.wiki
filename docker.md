@@ -11,8 +11,8 @@ After the `init`, it will give you information about public and private keys. Af
 
 Now you're running docker in a linux VM on your Mac!
 
-### Linux
-    `sudo apt-get install docker.io`
+### Linux  
+`sudo apt-get install docker.io`
 
 ## Pull Required Docker Images
 I've created an image that has all the vdj processing software installed on it. Add it to your local images.  
