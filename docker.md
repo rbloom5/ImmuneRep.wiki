@@ -1,5 +1,5 @@
 ## Get Docker Running (Mac)
-Install docker and boot2docker. boot2docker allows you to run a lightweight linux VM on a Mac. 
+Install docker and boot2docker. boot2docker allows you to run a lightweight linux VM on a Mac.   
     `brew install docker`  
     `brew install boot2docker`  
 
