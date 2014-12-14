@@ -17,7 +17,7 @@ I've created an image that has all the vdj processing software installed on it. 
 
 ## Process Data
 Now you can create a docker container that performs vdj processing. This is the command:  
-`docker run -d -v <host-data-directory>:/home/data/ rzeller/vdj-process /home/vdjfasta/bin/fasta-vdj-pipeline.pl --file=/home/data/<file-to-process>`  
+`docker run -d -v <host-data-directory>:/home/data/ rzeller/vdj-process /home/vdjfasta/bin/fasta-vdj-pipeline.pl --file=/home/data/<file-to-process> --verbose=1`  
 I'll walk you through each part so you know how to use it.
 
 `docker run` is for running a command in a new container.
@@ -28,7 +28,7 @@ The '-d' option daemonizes the process so it will run in the background.
 
 `rzeller/vdj-process` is the name of the image that the container is created from. This specific image has all the vdj processing software on it (vjdfasta, hmmer, ncbi-blast).
 
-After that is the command that we want the container to execute `/home/vdjfasta/bin/fasta-vdj-pipeline.pl --file=/home/data/<file-to-process> --verbose=1`
+After that is the command that we want the container to execute `/home/vdjfasta/bin/fasta-vdj-pipeline.pl --file=/home/data/<file-to-process> --verbose=1`. This is the vdjfasta processing pipeline using the verbose option, but you can run any command that the container can run.
 
 
 
