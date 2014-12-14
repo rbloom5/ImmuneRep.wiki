@@ -1,4 +1,5 @@
-## Get Docker Running (Mac)
+## Get Docker Running
+### Mac
 Install docker and boot2docker. boot2docker allows you to run a lightweight linux VM on a Mac.   
     `brew install docker`  
     `brew install boot2docker`  
@@ -8,7 +9,10 @@ Initialize and start a vm using boot2docker.
     `boot2docker up`  
 After the `init`, it will give you information about public and private keys. After `up`, it will ask you to run a few `export` commands in the terminal. Do it.
 
-Now you're running docker in a linux VM on your MAC!
+Now you're running docker in a linux VM on your Mac!
+
+### Linux
+    `sudo apt-get install docker.io`
 
 ## Pull Required Docker Images
 I've created an image that has all the vdj processing software installed on it. Add it to your local images.  
