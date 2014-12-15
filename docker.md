@@ -3,6 +3,7 @@
 Install docker and boot2docker. boot2docker allows you to run a lightweight linux VM on a Mac.   
     `brew install docker`  
     `brew install boot2docker`  
+ ***Update on this, I actually had better luck downloading boot2docker from here: https://github.com/boot2docker/osx-installer/releases/tag/v1.3.2, with the default homebrew installation I was missing a lot of dependencies for some reason..**** -Ryan
 
 Initialize and start a vm using boot2docker.  
     `boot2docker init`  
